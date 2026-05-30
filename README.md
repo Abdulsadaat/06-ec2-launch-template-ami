@@ -1,0 +1,1 @@
+# 06-ec2-launch-template-ami
